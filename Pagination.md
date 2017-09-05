@@ -25,7 +25,7 @@ type PostPage struct {
 }
 ```
 
-And meanwhile there're three method `Current`, `Next` and `Previous`.
+And meanwhile generated three methods `Current`, `Next` and `Previous`:
 
 ```go
 // Current get the current page of PostPage object for pagination
