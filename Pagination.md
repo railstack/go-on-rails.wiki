@@ -38,7 +38,7 @@ func (_p *PostPage) Previous() ([]Post, error)
 You can init a `PostPage` at first:
 
 ```go
-pp := PostPage{Order: map[string]string{"id", "desc"}, PerPage: 5}
+pp := PostPage{Order: map[string]string{"id": "desc"}, PerPage: 5}
 ```
 Then get the first page:
 
@@ -78,7 +78,7 @@ You can add a where clause with parameters as a filter when init a PostPage obje
 pp := PostPage{
 WhereString: "title LIKE ? AND hits > ?", 
 WhereParams: []interface{}{"%go-on-rails%", 200}, 
-Order: map[string]string{"id", "desc"}, 
+Order: map[string]string{"id": "desc"}, 
 PerPage: 5}
 ```
 Here the `WhereString` is used with `WhereParams`.
