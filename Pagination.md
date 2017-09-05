@@ -75,6 +75,10 @@ fmt.Println(pp.TotalItems)
 You can add a where clause with parameters as a filter when init a PostPage object:
 
 ```go
-pp := PostPage{WhereString: "title LIKE '%?%' AND hit > ?", WhereParams: []interface{}{"go-on-rails", 200}, Order: map[string]string{"id", "desc"}, PerPage: 5}
+pp := PostPage{
+WhereString: "title LIKE '%?%' AND hit > ?", 
+WhereParams: []interface{}{"go-on-rails", 200}, 
+Order: map[string]string{"id", "desc"}, 
+PerPage: 5}
 ```
 Here the `WhereString` is used with `WhereParams`.
