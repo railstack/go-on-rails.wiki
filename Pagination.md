@@ -76,7 +76,7 @@ fmt.Println(pp.TotalItems)
 
 ## Add a where clause
 
-You can add a where clause with parameters as a filter when init a PostPage object:
+You can add a where clause with parameters as a filter when init a `PostPage` object:
 
 ```go
 pp := PostPage{
