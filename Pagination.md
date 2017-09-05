@@ -9,7 +9,7 @@ What's a keyset pagination: [http://use-the-index-luke.com/no-offset](http://use
 
 ## Basic Usage
 
-Take a model named `Post` as example. There will be a data type `PostPage` for pagination:
+Take a model named `Post` as an example. There will be a data type `PostPage` for pagination:
 
 ```go
 type PostPage struct {
