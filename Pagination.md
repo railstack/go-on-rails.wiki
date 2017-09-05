@@ -76,7 +76,7 @@ You can add a where clause with parameters as a filter when init a PostPage obje
 
 ```go
 pp := PostPage{
-WhereString: "title LIKE ? AND hit > ?", 
+WhereString: "title LIKE ? AND hits > ?", 
 WhereParams: []interface{}{"%go-on-rails%", 200}, 
 Order: map[string]string{"id", "desc"}, 
 PerPage: 5}
