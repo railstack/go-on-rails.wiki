@@ -3,7 +3,7 @@
 
 What's a keyset pagination: [http://use-the-index-luke.com/no-offset](http://use-the-index-luke.com/no-offset).
 
-## Usage
+## Basic Usage
 
 Take a model named `Post` as example. There will be a data type `PostPage` for pagination:
 
@@ -69,3 +69,12 @@ Show total pages and total count:
 fmt.Println(pp.TotalPages)
 fmt.Println(pp.TotalItems)
 ```
+
+## Add a where clause
+
+You can add a where clause with parameters as a filter when init a PostPage object:
+
+```go
+pp := PostPage{WhereString: "title LIKE '%?%' AND hit > ?", WhereParams: []interface{}{"go-on-rails", 200}, Order: map[string]string{"id", "desc"}, PerPage: 5}
+```
+Here the `WhereString` is used with `WhereParams`.
