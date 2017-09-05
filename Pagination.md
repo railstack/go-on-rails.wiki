@@ -81,4 +81,4 @@ WhereParams: []interface{}{"%go-on-rails%", 200},
 Order: map[string]string{"id": "desc"}, 
 PerPage: 5}
 ```
-Here the `WhereString` is used with `WhereParams`.
+Here the `WhereString` is a ? binding with `WhereParams` correspondingly.
