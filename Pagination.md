@@ -34,3 +34,38 @@ func (_p *PostPage) Next() ([]Post, error)
 func (_p *PostPage) Previous() ([]Post, error)
 
 ```
+
+You can init a `PostPage` at first:
+
+```go
+pp := PostPage{Order: map[string]string{"id", "desc"}, PerPage: 5}
+```
+Then get the first page:
+
+```go
+ps, err := pp.Current()
+```
+Then next page:
+
+```go
+ps, err = pp.Next()
+```
+
+Or back to previous page:
+
+```go
+ps, err = pp.Previous()
+```
+
+Show the current page number:
+
+```go
+fmt.Println(pp.PageNum)
+```
+
+Show total pages and total count:
+
+```go
+fmt.Println(pp.TotalPages)
+fmt.Println(pp.TotalItems)
+```
