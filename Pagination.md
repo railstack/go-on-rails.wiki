@@ -42,7 +42,7 @@ func (_p *PostPage) Previous() ([]Post, error)
 You can init a `PostPage` at first:
 
 ```go
-pp := PostPage{Order: map[string]string{"id": "desc"}, PerPage: 5}
+pp := &PostPage{Order: map[string]string{"id": "desc"}, PerPage: 5}
 ```
 Then get the first page:
 
@@ -79,7 +79,7 @@ fmt.Println(pp.TotalItems)
 You can add a where clause with parameters as a filter when init a `PostPage` object:
 
 ```go
-pp := PostPage{
+pp := &PostPage{
 WhereString: "title LIKE ? AND hits > ?", 
 WhereParams: []interface{}{"%go-on-rails%", 200}, 
 Order: map[string]string{"id": "desc"}, 
