@@ -1,1 +1,0 @@
-![go-on-rails](https://raw.githubusercontent.com/goonr/go-on-rails/master/go-on-rails.png)
