@@ -112,6 +112,20 @@ function IndexHandler(c *gin.Context) {
         PerPage: 5,
         FirstId: firstId,
         LastId: lastId}
-  
+
+    ps := []Post
+    switch pagination {
+        case "previous":
+            ps, _ = pp.Previous()
+        case "current":
+            ps, _ = pp.Current()
+        case "next":
+            ps, _ = pp.Next()
+    }
+
+    c.JSON(200, gin.H{
+			"status":  "success"
+			"data": ps
+		})
 }
 ```
