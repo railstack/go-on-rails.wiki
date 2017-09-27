@@ -130,7 +130,7 @@ function IndexHandler(c *gin.Context) {
 }
 ```
 
-## How to build a url in the View?
+## How to build a url in a View?
 
 In the View, take the GET action for example, the url will be:
 
