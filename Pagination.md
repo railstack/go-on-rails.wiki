@@ -87,7 +87,7 @@ PerPage: 5}
 ```
 Here the `WhereString` is a ? binding with `WhereParams` correspondingly.
 
-## A sample code in a Controller
+## A sample code in a Controller(Handler function)
 
 All above is making a pagination object in the Model level, now we show how to make it work from the View to the Controller(a handler), and then call the methods of the object.
 
