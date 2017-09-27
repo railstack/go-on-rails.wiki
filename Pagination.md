@@ -102,8 +102,8 @@ In our Controller, we will do some check and then get the right page:
 // for example, we use the Gin framework, and this's in a function named IndexHander
 function IndexHandler(c *gin.Context) {
     pagination := c.Param("pagination")
-    firstId := strconv.Atoi(c.Param("first_id"))
-    lastId := strconv.Atoi(c.Param("last_id"))
+    firstId, _ := strconv.ParseInt(c.Param("first_id"), 10, 64)
+    lastId, _ := strconv.ParseInt(c.Param("last_id"), 10, 64)
     
     pp := &PostPage{
         WhereString: "title LIKE ? AND hits > ?", 
