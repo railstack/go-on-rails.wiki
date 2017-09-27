@@ -117,10 +117,10 @@ function IndexHandler(c *gin.Context) {
     switch pagination {
         case "previous":
             ps, _ = pp.Previous()
-        case "current":
-            ps, _ = pp.Current()
         case "next":
             ps, _ = pp.Next()
+        default:
+            ps, _ = pp.Current()
     }
 
     c.JSON(200, gin.H{
