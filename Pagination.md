@@ -102,8 +102,8 @@ In our Controller, we will do some check and then get the right page:
 // for example, we use the Gin framework, and this's in a function named IndexHander
 function IndexHandler(c *gin.Context) {
     pagination := c.Param("pagination")
-    firstId := c.Param("first_id")
-    lastId := c.Param("last_id")
+    firstId := strconv.Atoi(c.Param("first_id"))
+    lastId := strconv.Atoi(c.Param("last_id"))
     
     pp := &PostPage{
         WhereString: "title LIKE ? AND hits > ?", 
@@ -129,3 +129,12 @@ function IndexHandler(c *gin.Context) {
 		})
 }
 ```
+
+## How to composite a url from the View?
+
+In the View, take the GET action for example, the url will be:
+
+```
+/posts?pagination=(previous|current|next)&first_id=A_NUM&last_id=A_NUM
+```
+
