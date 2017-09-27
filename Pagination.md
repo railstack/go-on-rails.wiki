@@ -96,7 +96,7 @@ For example we GET an index page and pass three parameters:
 * first_id: the first ID in the page, optional, it will be 0 if omited
 * last_id: the last ID in the page, optional, it will be 0 if omited
 
-In our Controller, we will do some check and then create a pagination object to get the right page. Here we take the [Gin framework](https://github.com/gin-gonic/gin) for example:
+In our Controller, we will do some check and then create a pagination object to get a page of records. Here we take the [Gin framework](https://github.com/gin-gonic/gin) for example:
 
 ```go
 function IndexHandler(c *gin.Context) {
