@@ -96,10 +96,9 @@ For example we GET an index page and pass three parameters:
 * first_id: the first ID in the page, optional, it will be 0 if omited
 * last_id: the last ID in the page, optional, it will be 0 if omited
 
-In our Controller, we will do some check and then get the right page:
+In our Controller, we will do some check and then get the right page. Here we take the [Gin framework](https://github.com/gin-gonic/gin) for example:
 
 ```go
-// for example, we use the [Gin framework](https://github.com/gin-gonic/gin), and this's in a function named IndexHander
 function IndexHandler(c *gin.Context) {
     pagination := c.Param("pagination")
     firstId, _ := strconv.ParseInt(c.Param("first_id"), 10, 64)
