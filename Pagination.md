@@ -132,7 +132,7 @@ function IndexHandler(c *gin.Context) {
 
 ## How to build a url in a View?
 
-In the View, take the GET action for example, the url will be:
+In the View, take the GET action for example, the relative path will be:
 
 ```
 /posts?pagination=(previous|current|next)&first_id=A_NUM&last_id=A_NUM
