@@ -96,10 +96,22 @@ For example we GET an index page and pass three parameters:
 * first_id: the first ID in the page, optional, it will be 0 if omited
 * last_id: the last ID in the page, optional, it will be 0 if omited
 
-In our Cotroller, we will do some checking and get the right page:
+In our Controller, we will do some check and then get the right page:
 
 ```go
 // for example, we use the Gin framework, and this's in a function named IndexHander
-function IndexHandler() {
+function IndexHandler(c *gin.Context) {
+    pagination := c.Param("pagination")
+    firstId := c.Param("first_id")
+    lastId := c.Param("last_id")
+    
+    pp := &PostPage{
+        WhereString: "title LIKE ? AND hits > ?", 
+        WhereParams: []interface{}{"%go-on-rails%", 200}, 
+        Order: map[string]string{"id": "desc"}, 
+        PerPage: 5,
+        FirstId: firstId,
+        LastId: lastId}
+  
 }
 ```
