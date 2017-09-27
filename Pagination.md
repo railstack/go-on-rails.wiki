@@ -99,7 +99,7 @@ For example we GET an index page and pass three parameters:
 In our Controller, we will do some check and then get the right page:
 
 ```go
-// for example, we use the Gin framework, and this's in a function named IndexHander
+// for example, we use the [Gin framework](https://github.com/gin-gonic/gin), and this's in a function named IndexHander
 function IndexHandler(c *gin.Context) {
     pagination := c.Param("pagination")
     firstId, _ := strconv.ParseInt(c.Param("first_id"), 10, 64)
