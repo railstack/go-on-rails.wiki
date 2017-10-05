@@ -100,7 +100,7 @@ In our Controller, we will do some check and then create a pagination object to 
 
 ```go
 function IndexHandler(c *gin.Context) {
-    pagination := c.Param("pagination")
+    direction := c.Param("direction")
     firstId, _ := strconv.ParseInt(c.Param("first_id"), 10, 64)
     lastId, _ := strconv.ParseInt(c.Param("last_id"), 10, 64)
     
@@ -113,7 +113,7 @@ function IndexHandler(c *gin.Context) {
         LastId: lastId}
 
     ps := []Post
-    switch pagination {
+    switch direction {
         case "previous":
             ps, _ = pp.Previous()
         case "next":
@@ -128,6 +128,32 @@ function IndexHandler(c *gin.Context) {
 		})
 }
 ```
+maybe you'll think the `switch` loop is tedious to write for every pagination controller, so there's a helper function for you: `GetPage`. We can rewrite switch section:
+
+```go
+function IndexHandler(c *gin.Context) {
+    direction := c.Param("direction")
+    firstId, _ := strconv.ParseInt(c.Param("first_id"), 10, 64)
+    lastId, _ := strconv.ParseInt(c.Param("last_id"), 10, 64)
+    
+    pp := &PostPage{
+        WhereString: "title LIKE ? AND hits > ?", 
+        WhereParams: []interface{}{"%go-on-rails%", 200}, 
+        Order: map[string]string{"id": "desc"}, 
+        PerPage: 5,
+        FirstId: firstId,
+        LastId: lastId}
+
+    ps, err := pp.GetPage(direction)
+
+    c.JSON(200, gin.H{
+			"status":  "success"
+			"data": ps
+		})
+}
+``` 
+
+it gets a little bit clearer!
 
 ## How to build a url in a View?
 
