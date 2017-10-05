@@ -92,7 +92,7 @@ Here the `WhereString` is a ? binding with `WhereParams` correspondingly.
 All above is making a pagination object in the Model level, now we show how to make it work from the View to the Controller(a handler), and then call the methods of the object.
 
 For example we GET an index page and pass three parameters: 
-* pagination: previous / current / next, optional, it will be `current` if omited
+* direction: previous / current / next, required
 * first_id: the first ID in the page, optional, it will be 0 if omited
 * last_id: the last ID in the page, optional, it will be 0 if omited
 
