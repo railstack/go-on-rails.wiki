@@ -1,3 +1,4 @@
 Welcome to the go-on-rails wiki!
 
 * [Built-in Pagination](https://github.com/goonr/go-on-rails/wiki/Pagination)
+* [Working with database nullable fields](https://github.com/goonr/go-on-rails/wiki/Working-with-database-nullable-fields)
