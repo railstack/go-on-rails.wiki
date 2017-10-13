@@ -1,4 +1,4 @@
-Rails is easy with database nullable fields, it return a nil if the field is NULL. It's idomatic and transparent for developers.
+Rails is easy with database nullable fields, it return a `nil` if the field is `NULL`. It's idiomatic and transparent for developers.
 
 But Go is a typed language, if you set a struct attribute as `string`, then you can't evaluate it as `nil`. Here's is a post for the situation: [working-with-db-nulls](http://pliutau.com/working-with-db-nulls/).
 
