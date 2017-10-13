@@ -1,6 +1,6 @@
 Rails is easy with database nullable fields, it return a `nil` if the value is `NULL`. It's idiomatic and transparent for us developers.
 
-But Go is a typed language, if you set a struct attribute as `string`, then you can't evaluate it as `nil`. Here's is a post for the situation: [working-with-db-nulls](http://pliutau.com/working-with-db-nulls/).
+But Go is a strict typed language, if you set a struct attribute as `string`, then you can't evaluate it as `nil`. Here's is a post for the situation: [working-with-db-nulls](http://pliutau.com/working-with-db-nulls/).
 
 ### Zero values
 
