@@ -14,7 +14,7 @@ float:      0.0
 time.Time:  '0001-01-01 00:00:00','+00:00','UTC'
 ```  
 
-for example, if a `string` typed field is NULL, we can set it as "".
+So for the database nullable field, if a `string` typed field value is NULL, we can set it as "" to make it consistent with Go's zero value specification.
 
 ### COALESCE  function
 
