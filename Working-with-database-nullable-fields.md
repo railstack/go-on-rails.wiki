@@ -25,7 +25,7 @@ Its basic usage is like this:
 ```sql
  COALESCE(column_a, [column_b, "default_string"]) AS an_alias_for_column_a
 ```
-It means that if column_a is NULL, we return one of its parameter in turn from the second ones which maybe is a column for query of a value for return.
+Here it means that if column_a is NULL, we return one of its parameter in turn from the second ones which maybe is a column for query of a value for return.
 
 So we can take the zero values for the COALESCE's second parameter, it'll be returned if the nullable field is NULL.
 
