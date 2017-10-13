@@ -46,7 +46,7 @@ type Person struct {
     Address        // Nullable field in database
 }
 ```
-we write a select clause for it with `zero`:
+we write a select clause for it with `zero` and then use the go-on-rails generated `FindPersonsBySql()` function to execute the query:
 
 ```go
 import (
