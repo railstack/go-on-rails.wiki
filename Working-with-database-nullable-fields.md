@@ -8,9 +8,9 @@ Go hasn't a `nil` for its basic types, but it provides `zero values` for them:
 
 ```
 string:     ""
-float:      0.0
 int:        0
 bool:       false
+float:      0.0
 time.Time:  '0001-01-01 00:00:00','+00:00','UTC'
 ```  
 
