@@ -16,6 +16,6 @@ time.Time:  '0001-01-01 00:00:00','+00:00','UTC'
 
 for example, if a `string` typed field is NULL, we can set it as "".
 
-### COALESCE function
+### COALESCE  function
 
 I hope go-on-rails can work with the nullable fields like Rails does, so I searched the web and found the `COALESCE`, a function available in most popular databases, here is the spark of inspiration: https://github.com/go-sql-driver/mysql/issues/34#issuecomment-158391340.
