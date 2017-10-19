@@ -53,7 +53,8 @@ import (
     "fmt"
 
     "github.com/goonr/zero"
-    // here we import the models in a relative path, we assume it is in the up folder of the current "controllers" folder 
+    // here we import the models in a relative path, 
+    // we assume it is in the up folder of the current "controllers" folder 
     m "../models"
 )
 
