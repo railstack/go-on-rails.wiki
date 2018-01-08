@@ -16,6 +16,6 @@ make image USER=goonr IMAGE=nice_app TAG=1.2.0
 
 Your system username and other default values(`IMAGE=myapp` and `TAG=latest`) will be used if you omit them.
 
-### Database connection in Docker
+### Database connection in Docker
 
 go-on-rails use the same database configuration with its Rails app defined in the `config/database.yml`. 
