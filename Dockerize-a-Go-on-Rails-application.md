@@ -12,4 +12,4 @@ The docker image names after a format like `USER/IMAGE:TAG`, you can pass the pa
 make image USER=goonr IMAGE=nice_app TAG=1.2.0
 ```
 
-System username and other default values(IMAGE=myapp and TAG=latest) will be used if you omit them.
+Your system username and other default values(IMAGE=myapp and TAG=latest) will be used if you omit them.
