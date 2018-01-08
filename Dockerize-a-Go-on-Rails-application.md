@@ -5,3 +5,11 @@ But we can't compile the assets like stylesheet, javascript and images into this
 In fact Docker is very nice solution for Golang web app release and deployment. So go-on-rails will generate a Dockerfile at meanwhile when generating the application. You can find a `Dockerfile` in the `go_app` folder.
 
 Now just run `make image` will build a docker image for the generated Golang app.
+
+The docker image names after a format like `USER/IMAGE:TAG`, you can pass the parameters as arguments to `make image` command:
+
+```bash
+make image USER=goonr IMAGE=nice_app TAG=1.2.0
+```
+
+System username and other default values will be used if you omit them.
