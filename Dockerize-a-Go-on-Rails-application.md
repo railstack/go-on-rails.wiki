@@ -24,4 +24,4 @@ go-on-rails use the same database configuration with its Rails app defined in th
 
 If the database's `host` is not a local address, i.e. `127.0.0.1` or `localhost`, Dockerfile will keep it as it is. If the database's `host` is a local address, Dockerfile will change the database host in the code as a container link as `database`, and you need set up another container as `database` by hand and link it in Rails app and run those Rails deploy at first.
 
-Or you can use a docker-compose skeleton we generate for running Rails app and Golang app all in containers. Then when the database `host` is a local one as above concerned, a `database` node can be found in this generated `docker-compose.yml` file. Of course you may need modify it with your situation.
+Or you can use a docker-compose skeleton we generate for running Rails app and Golang app all in containers. Then when the database `host` is a local one as above concerned, a `database` node can be found in this generated `docker-compose.yml` file. Of course you may need modify it with your own situation.
