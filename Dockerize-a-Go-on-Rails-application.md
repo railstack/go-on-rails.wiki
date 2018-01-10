@@ -26,4 +26,4 @@ If the database's `host` is not a local address, i.e. `127.0.0.1` or `localhost`
 
 Or you can use a docker-compose skeleton we generate for running Rails app and Golang app all in containers. Then when the database `host` is a local one as above concerned, a `database` node can be found in this generated `docker-compose.yml` file. Of course you may need modify it with your own situation.
 
-Note: The database SQLite is not supported to generate a `database` config in such a Dockerfile and docker-compose.
+**Note**: The database SQLite is not supported to generate a `database` config in such a Dockerfile and docker-compose.
