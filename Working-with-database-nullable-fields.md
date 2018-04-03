@@ -35,7 +35,7 @@ Then `go-on-rails` v0.1.11 is released with the feature built in. All the functi
 
 ### A Go package for it
 
-And I write a Go package as a helper for you to write your own SQL clause that's also safe with nullable fields: [zero](https://github.com/goonr/zero).
+And I write a Go package as a helper for you to write your own SQL clause that's also safe with nullable fields: [zero](https://github.com/railstack/zero).
 
 For example, we has a struct:
 
@@ -52,7 +52,7 @@ we write a select clause for it with `zero` and then use the go-on-rails generat
 import (
     "fmt"
 
-    "github.com/goonr/zero"
+    "github.com/railstack/zero"
     // here we import the models in a relative path, 
     // we assume it is in the up folder of the current "controllers" folder 
     m "../models"
