@@ -6,7 +6,7 @@ In fact Docker is very nice solution for Golang web app release and deployment. 
 
 ### Build a Docker image
 
-Now just run `make image` will build a docker image for the generated Golang app.
+Now just run `make image` under the `go_app` directory will build a docker image for the generated Golang app.
 
 The docker image names after a format like `USER/IMAGE:TAG`, you can pass the values as arguments to `make image` command, like:
 
