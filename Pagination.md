@@ -160,7 +160,7 @@ it gets a little bit clearer!
 In the View, take the GET action for example, the relative path will be:
 
 ```
-/posts?]dirction=(previous|current|next)&first_id=A_NUM&last_id=A_NUM
+/posts?direction=(previous|current|next)&first_id=A_NUM&last_id=A_NUM
 ```
 
 Other actions like POST are similar to pass the three parameters: `direction`, `first_id` and `last_id`.
